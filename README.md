@@ -1,4 +1,4 @@
-### Buenas, soy Diego 👋
+### Buenas, soy Diego 👽
 
 Ando metido en el mundo del análisis de sistemas, armando aplicaciones web y soluciones prácticas para negocios reales. Me gusta desarmar las ideas hasta entender cómo funcionan por dentro y llevarlas a algo que sirva de verdad.
 
